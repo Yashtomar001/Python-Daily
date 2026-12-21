@@ -1,8 +1,8 @@
 ﻿# Python-Daily
-## Day 1 — Python Basics
+##  Python Basics
 Learnt `print()`, variables, data types (string, int, float, bool) and taking user input with `input()`.
 Built `day01_basics.py` — a small program that prints my intro and greets the user by name.
 
-## 🐍 Python - Day 2 (`Maths/Maths.py`)
+## Arithematic operations
 Practiced arithmetic operators (`+`, `-`, `*`, `//`, `%`, `**`) and type conversion using `float(input())`.
 Built a basic calculator that takes two user numbers and prints their sum, product, and subtraction.
