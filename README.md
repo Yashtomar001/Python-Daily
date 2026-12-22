@@ -6,3 +6,10 @@ Built `day01_basics.py` — a small program that prints my intro and greets the 
 ## Arithematic operations
 Practiced arithmetic operators (`+`, `-`, `*`, `//`, `%`, `**`) and type conversion using `float(input())`.
 Built a basic calculator that takes two user numbers and prints their sum, product, and subtraction.
+
+## Strings/f-Strings
+
+Practiced strings and f-strings: `input().strip()`, `upper()`, `len()`,
+string reversal with `[::-1]`, and `replace()`.
+
+Built a small program that takes my name and prints it in different ways.
