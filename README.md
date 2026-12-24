@@ -22,7 +22,7 @@ Control program flow by executing different actions based on conditions:
 - **`else`**: Runs as a fallback when all conditions are false.
 
 
-### Loops
+# Loops
  1. `for` Loop - Used for iterating over a sequence (list, tuple, string, or range).
 2. `while` Loop - Repeats a block of code as long as a condition is `True`.
 3. Loop Control Statements - Modifies the normal flow of a loop using `break`, `continue`, and `pass`.
