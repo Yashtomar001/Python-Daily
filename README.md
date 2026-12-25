@@ -1,6 +1,10 @@
-#Check out the [Python Mastery Project](https://muse.ai/library/artifacts/python-mastery-project).
-### Use this link if any one want to learn python I an learning made this on Muse AI Also try to give me review.
-Check out the [Python Mastery Project](https://img.shields.io/badge/https%3A%2F%2Fgithub.com%2FYashtomar001%2FPython-Daily)
+# 🐍 Python-Daily
+
+[![Python Mastery Project](https://img.shields.io/badge/https%3A%2F%2Fgithub.com%2FYashtomar001%2FPython-Daily)](https://img.shields.io/badge/https%3A%2F%2Fgithub.com%2FYashtomar001%2FPython-Daily)
+[![Leave a Review](https://img.shields.io/badge/https%3A%2F%2Fgithub.com%2FYashtomar001%2FPython-Daily)](https://github.com/Yashtomar001/Python-Daily)
+
+> Learning Python step by step! Check out my interactive **[Python Mastery Project on Muse AI](https://muse.ai/library/artifacts/python-mastery-project)**, or **[click here to leave a review](https://github.com/Yashtomar001/Python-Daily)**!
+
 
 
 
