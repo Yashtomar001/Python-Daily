@@ -1,4 +1,10 @@
-﻿# Python-Daily
+#Check out the [Python Mastery Project](https://muse.ai/library/artifacts/python-mastery-project).
+### Use this link if any one want to learn python I an learning made this on Muse AI Also try to give me review.
+Check out the [Python Mastery Project](https://img.shields.io/badge/https%3A%2F%2Fgithub.com%2FYashtomar001%2FPython-Daily)
+
+
+
+# Python-Daily
 ##  Python Basics
 Learnt `print()`, variables, data types (string, int, float, bool) and taking user input with `input()`.
 Built `day01_basics.py` — a small program that prints my intro and greets the user by name.
