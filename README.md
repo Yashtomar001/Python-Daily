@@ -58,6 +58,3 @@ Practice scripts exploring how to write clean, reusable code using Python functi
 * **`Many_value.py`** – Passing multiple arguments into a function.
 * **`Maths_fn.py`** – Performing mathematical operations inside functions.
 * **`Return_Mny_val...py`** – Returning multiple values from a single function.
-
-4. Loop Control Statements - Modifies the normal flow of a loop using `break`, `continue`, and `pass`.
-5. Nested Loops - A loop inside another loop, useful for working with grids or pairs
