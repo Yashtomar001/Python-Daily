@@ -47,5 +47,17 @@ A collection of Python scripts covering core list operations, built-in methods, 
 ### Loops
  1. `for` Loop - Used for iterating over a sequence (list, tuple, string, or range).
 2. `while` Loop - Repeats a block of code as long as a condition is `True`.
-3. Loop Control Statements - Modifies the normal flow of a loop using `break`, `continue`, and `pass`.
-4. Nested Loops - A loop inside another loop, useful for working with grids or pairs
+
+
+##  Functions
+
+Practice scripts exploring how to write clean, reusable code using Python functions:
+* **`Basic_fn.py`** – Defining and calling basic functions.
+* **`Bmi-cal.py`** – A Body Mass Index (BMI) calculator built using functions.
+* **`Def_value.py`** – Working with default parameter values in functions.
+* **`Many_value.py`** – Passing multiple arguments into a function.
+* **`Maths_fn.py`** – Performing mathematical operations inside functions.
+* **`Return_Mny_val...py`** – Returning multiple values from a single function.
+
+4. Loop Control Statements - Modifies the normal flow of a loop using `break`, `continue`, and `pass`.
+5. Nested Loops - A loop inside another loop, useful for working with grids or pairs
