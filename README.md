@@ -71,3 +71,15 @@ Python practice exercises covering fundamental dictionary and set operations:
 * **`Count_dict.py`** – Counting item frequencies using a dictionary pattern
 * **`Nest_dict.py`** – Working with nested dictionaries and dictionary comprehensions
 * **`Set_nuq_itms.py`** – Using sets to remove duplicates and perform union, intersection, and difference operations
+
+
+## File Operations Practice
+
+Python practice exercises covering fundamental file handling and error management:
+* **`Write_file.py`** - Creating files and writing new content using write mode
+* **`Append.py`** - Adding new text to existing files without overwriting using append mode
+* **`Read_whl_fl.py`** - Reading and displaying the entire content of a file at once
+* **`Read_fl_line.py`** - Reading file contents line by line
+* **`Error_handle.py`** - Handling exceptions safely during file operations using `try-except`
+* **`Handle_miss.py`** - Catching and handling missing files using `FileNotFoundError`
+* **`notes.txt`** - Sample text file used for testing read, write, and append operations
