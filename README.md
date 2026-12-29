@@ -83,3 +83,22 @@ Python practice exercises covering fundamental file handling and error managemen
 * **`Error_handle.py`** - Handling exceptions safely during file operations using `try-except`
 * **`Handle_miss.py`** - Catching and handling missing files using `FileNotFoundError`
 * **`notes.txt`** - Sample text file used for testing read, write, and append operations
+
+## Python Object-Oriented Programming (OOP)
+
+A collection of Python practice scripts exploring core Object-Oriented Programming concepts, class structures, and inheritance.
+
+### Files Included
+
+* **`Class_bluprnt_o...py`** – Demonstrates how to define classes as blueprints for creating objects.
+* **`Class_var.py`** – Explores the difference between class variables and instance variables.
+* **`Inheritence_chil...py`** – Covers single/multi-level inheritance and how child classes extend parent classes.
+* **`Make_obj_thm.py`** – Practice instantiating objects and working with attributes and methods.
+* **`Obj_sty_sep.py`** – Examples of organizing object behaviors and keeping state/logic cleanly separated.
+
+### Concepts Covered
+
+* Classes and Objects (`__init__`, `self`)
+* Instance vs. Class Variables
+* Inheritance and Method Overriding
+* Encapsulation and Code Organization
