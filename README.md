@@ -96,9 +96,15 @@ A collection of Python practice scripts exploring core Object-Oriented Programmi
 * **`Make_obj_thm.py`** – Practice instantiating objects and working with attributes and methods.
 * **`Obj_sty_sep.py`** – Examples of organizing object behaviors and keeping state/logic cleanly separated.
 
-### Concepts Covered
 
-* Classes and Objects (`__init__`, `self`)
-* Instance vs. Class Variables
-* Inheritance and Method Overriding
-* Encapsulation and Code Organization
+##  List & Dictionary Comprehensions (`List&Dict`)
+
+### Files Included:
+* **`Comp.py`** – General examples and basics of Python comprehensions.
+* **`Dict_comp_key...`** – Creating and manipulating dictionaries using key-value comprehensions.
+* **`List_comp_sam...`** – Sample exercises comparing standard loops with list comprehensions.
+* **`Old_first_empty...`** – Demonstrating the traditional approach (initializing an empty list/dict and appending) vs. modern comprehensions.
+* **`Range_sq.py`** – Generating sequences of squared numbers using `range()` inside a comprehension.
+* **`Set_comp_uniq...`** – Extracting unique elements using set comprehensions.
+* **`Trans_text_item...`** – Transforming and filtering text items efficiently.
+
