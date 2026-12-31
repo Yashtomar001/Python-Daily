@@ -35,8 +35,6 @@ Control program flow by executing different actions based on conditions:
 
 A collection of Python scripts covering core list operations, built-in methods, and key differences between similar functions.
 
-## Files & Concepts Covered
-
 * **`Indexing_slicing.py`** – Accessing single items with positive/negative indexing and extracting sublists with slicing (`[start:stop:step]`).
 * **`Adding_items.py`** – Adding elements using `append()` (single item), `extend()` (multiple items), and `insert()` (at a specific index).
 * **`Removing_items.py`** – Deleting elements using `remove()` (by value), `pop()` (by index with return), `del` (by index/slice), and `clear()` (empty list).
@@ -52,6 +50,7 @@ A collection of Python scripts covering core list operations, built-in methods, 
 ##  Functions
 
 Practice scripts exploring how to write clean, reusable code using Python functions:
+
 * **`Basic_fn.py`** – Defining and calling basic functions.
 * **`Bmi-cal.py`** – A Body Mass Index (BMI) calculator built using functions.
 * **`Def_value.py`** – Working with default parameter values in functions.
@@ -63,6 +62,7 @@ Practice scripts exploring how to write clean, reusable code using Python functi
 ## Dictionaries & Sets Practice
 
 Python practice exercises covering fundamental dictionary and set operations:
+
 * **`Create_dict.py`** – Creating dictionaries with key-value pairs
 * **`Read_value.py`** – Accessing dictionary values directly and safely using `.get()`
 * **`Change_in_dict.py`** – Adding, updating, and removing dictionary entries
@@ -76,6 +76,7 @@ Python practice exercises covering fundamental dictionary and set operations:
 ## File Operations Practice
 
 Python practice exercises covering fundamental file handling and error management:
+
 * **`Write_file.py`** - Creating files and writing new content using write mode
 * **`Append.py`** - Adding new text to existing files without overwriting using append mode
 * **`Read_whl_fl.py`** - Reading and displaying the entire content of a file at once
@@ -88,8 +89,6 @@ Python practice exercises covering fundamental file handling and error managemen
 
 A collection of Python practice scripts exploring core Object-Oriented Programming concepts, class structures, and inheritance.
 
-### Files Included
-
 * **`Class_bluprnt_o...py`** – Demonstrates how to define classes as blueprints for creating objects.
 * **`Class_var.py`** – Explores the difference between class variables and instance variables.
 * **`Inheritence_chil...py`** – Covers single/multi-level inheritance and how child classes extend parent classes.
@@ -99,8 +98,8 @@ A collection of Python practice scripts exploring core Object-Oriented Programmi
 
 ##  List & Dictionary Comprehensions (`List&Dict`)
 
-### Files Included:
-* **`Comp.py`** – General examples and basics of Python comprehensions.
+A collection of Python practice scripts exploring general examples and basics of Python comprehensions.
+
 * **`Dict_comp_key...`** – Creating and manipulating dictionaries using key-value comprehensions.
 * **`List_comp_sam...`** – Sample exercises comparing standard loops with list comprehensions.
 * **`Old_first_empty...`** – Demonstrating the traditional approach (initializing an empty list/dict and appending) vs. modern comprehensions.
@@ -112,9 +111,6 @@ A collection of Python practice scripts exploring core Object-Oriented Programmi
 # Python Modules Practice
 
 This repository contains practice scripts and examples demonstrating how to use built-in Python modules as well as how to create and import custom modules.
-
-
-## Project Structure
 
 * **`Date_time.py`**: Fetching current dates/times, formatting timestamps, and performing date arithmetic.
 * **`Maths_module.py`**: Using built-in mathematical constants and functions (e.g., square roots, trigonometry, rounding).
