@@ -108,3 +108,16 @@ A collection of Python practice scripts exploring core Object-Oriented Programmi
 * **`Set_comp_uniq...`** – Extracting unique elements using set comprehensions.
 * **`Trans_text_item...`** – Transforming and filtering text items efficiently.
 
+
+# Python Modules Practice
+
+This repository contains practice scripts and examples demonstrating how to use built-in Python modules as well as how to create and import custom modules.
+
+
+## Project Structure
+
+* **`Date_time.py`**: Fetching current dates/times, formatting timestamps, and performing date arithmetic.
+* **`Maths_module.py`**: Using built-in mathematical constants and functions (e.g., square roots, trigonometry, rounding).
+* **`Random_mod.py`**: Generating random integers, floats, and making random choices from sequences.
+* **`Own_modules`**: Writing reusable functions in a separate Python file and importing them into another script.
+* **`Full_module.py`**: Bringing together concepts from built-in and custom modules in a single script.
