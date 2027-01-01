@@ -117,3 +117,14 @@ This repository contains practice scripts and examples demonstrating how to use 
 * **`Random_mod.py`**: Generating random integers, floats, and making random choices from sequences.
 * **`Own_modules`**: Writing reusable functions in a separate Python file and importing them into another script.
 * **`Full_module.py`**: Bringing together concepts from built-in and custom modules in a single script.
+
+
+# Python & JSON Data Handling
+
+A collection of Python practice scripts exploring how to store, read, and iterate through structured data using JSON files.
+
+* `contacts.json` – Stores sample contact information in structured JSON format.
+* `Full_code.py` – Complete implementation combining loading, saving, and displaying contact data.
+* `Function_load.py` – Demonstrates how to read and parse data from a JSON file using functions.
+* `Loop_show.py` – Practice iterating through parsed JSON data and displaying stored records.
+
