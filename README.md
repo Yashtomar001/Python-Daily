@@ -128,3 +128,9 @@ A collection of Python practice scripts exploring how to store, read, and iterat
 * `Function_load.py` – Demonstrates how to read and parse data from a JSON file using functions.
 * `Loop_show.py` – Practice iterating through parsed JSON data and displaying stored records.
 
+
+# Contact Management System
+
+* **`Function_load_cntct.py`**: Contains the core functions responsible for reading, loading, and handling contact data from storage.
+* **`Loop_show_out.py`**: Runs the main execution loop to iterate through and display the contact list output to the user.
+* **`contacts.json`**: Stores the structured contact records (such as names, phone numbers, and emails) in JSON format.
